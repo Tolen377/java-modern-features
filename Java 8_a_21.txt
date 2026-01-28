@@ -1,0 +1,3 @@
+------------> JShell
+	- jshell ---> abrir la shell de java
+	- /exit  ---> salir de la shell
