@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/auth/auth.iml" filepath="$PROJECT_DIR$/auth/auth.iml" />
+      <module fileurl="file://$PROJECT_DIR$/client/client.iml" filepath="$PROJECT_DIR$/client/client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ldap-auth/ldap-auth.iml" filepath="$PROJECT_DIR$/ldap-auth/ldap-auth.iml" />
+      <module fileurl="file://$PROJECT_DIR$/mobile-client/mobile-client.iml" filepath="$PROJECT_DIR$/mobile-client/mobile-client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/model/model.iml" filepath="$PROJECT_DIR$/model/model.iml" />
+      <module fileurl="file://$PROJECT_DIR$/saml-auth/saml-auth.iml" filepath="$PROJECT_DIR$/saml-auth/saml-auth.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tolen-module.iml" filepath="$PROJECT_DIR$/tolen-module.iml" />
+    </modules>
+  </component>
+</project>
